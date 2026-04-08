@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Городской парк — отзывы</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Городской парк - SHEIN</a>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="places.html">Локации</a>
+        <a class="nav-link active" href="feedback.html">Отзывы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <h1>Отзывы посетителей</h1>
+        <p class="lead">
+          Последние отзывы за 24 часа
+        </p>
+      </div>
+    </section>
+
+    <!-- Блок с 4 отзывами -->
+    <section class="container section">
+      <div class="reviews">
+
+        <!-- ОТЗЫВ 1 -->
+        <article class="review">
+          <img class="review-avatar" src="images/111.jpg" alt="Фото отзыва 1">
+          <div class="review-body">
+            <div class="review-head">
+              <h2 class="review-name">Даниил Байкин</h2>
+              <p class="review-meta">3 часа назад</p>
+            </div>
+
+            <p class="review-text">
+              Погуляли с любимым по этому фантастическому парку. Нам все понравилось, парк реально тема, особенно детская плащадка, подметил пару ребятишек, сегодня вечером буду уже у них дома :)
+            </p>
+          </div>
+        </article>
+
+        <!-- ОТЗЫВ 2 -->
+        <article class="review">
+          <img class="review-avatar" src="images/222.jpg" alt="Фото отзыва 2">
+          <div class="review-body">
+            <div class="review-head">
+              <h2 class="review-name">Егор Харитонов</h2>
+              <p class="review-meta">1 час назад</p>
+            </div>
+
+            <p class="review-text">
+              Прогулялся я тут, ну вроде нормально. Увидел только, как задержали одного педофила, который пристовал к детям, хотя бы что то было интересное за день.
+            </p>
+          </div>
+        </article>
+
+        <!-- ОТЗЫВ 3 -->
+        <article class="review">
+          <img class="review-avatar" src="images/333.jpg" alt="Фото отзыва 3">
+          <div class="review-body">
+            <div class="review-head">
+              <h2 class="review-name">София Петрова</h2>
+              <p class="review-meta">5 часов назад</p>
+            </div>
+
+            <p class="review-text">
+              Прошлась по парку, мне все очень понравилось! Поймала белку, забрала себе🐿️
+            </p>
+          </div>
+        </article>
+
+        <!-- ОТЗЫВ 4 -->
+        <article class="review">
+          <img class="review-avatar" src="images/444.jpg" alt="Фото отзыва 4">
+          <div class="review-body">
+            <div class="review-head">
+              <h2 class="review-name">Артур Симонян</h2>
+              <p class="review-meta">20 минут назад</p>
+            </div>
+
+            <p class="review-text">
+              Очень странный день - полиция бегала за мужчиной в пальто, девушка бегала по парку за белкой, детей в парке резко стало меньще.. Как будто я сам словил белку у  себя в голове676767
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Форма отзывов и предложений -->
+    <section class="container section">
+      <h2>Оставить отзыв или предложение</h2>
+
+      <form class="form" action="#" method="post">
+        <div class="form-row">
+          <label class="field">
+            <span class="field-label">Имя</span>
+            <input class="field-input" type="text" name="name" placeholder="Например, Иван" required>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Email</span>
+            <input class="field-input" type="email" name="email" placeholder="name@example.com" required>
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field-label">Тема</span>
+          <select class="field-input" name="topic" required>
+            <option value="" selected disabled>Выберите тему</option>
+            <option value="review">Отзыв о парке</option>
+            <option value="idea">Предложение / идея</option>
+            <option value="problem">Сообщить о проблеме</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Сообщение</span>
+          <textarea class="field-input" name="message" rows="6" placeholder="Напишите ваш отзыв или предложение..." required></textarea>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" name="agree" required>
+          <span>Я согласен(на) на обработку данных для обратной связи</span>
+        </label>
+
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Городской парк</p>
+      <p>Контакты: <a href="t1geon.off@gmail.com">t1geon.off@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
